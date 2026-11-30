@@ -1,4 +1,4 @@
-"""Statistics for a list of marks."""
+"""Statistics helpers."""
 
 def lowest(marks):
     return min(marks)
